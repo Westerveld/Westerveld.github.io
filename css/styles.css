@@ -123,6 +123,11 @@ h2.reactive-header {
 .card-text {
     color: var(--text-secondary);
 }
+.row {
+    --bs-gutter-y: 1.5rem;  /* Adjust vertical gap between rows */
+    --bs-gutter-x: 1.5rem;  /* Adjust horizontal gap between columns */
+}
+
 
 /* Projects Page */
 /* Filter Buttons */
@@ -293,10 +298,23 @@ h2.reactive-header {
     object-fit: cover;
 }
 
-.project-item .card-body {
+.project-item {
     display: flex;
     flex-direction: column;
 }
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 2rem;
+}
+
+.talk-card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
 
 .project-item .card-text {
     flex-grow: 1;
